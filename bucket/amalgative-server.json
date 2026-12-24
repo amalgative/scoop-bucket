@@ -1,18 +1,18 @@
 {
-  "version": "0.2.15",
+  "version": "0.2.16",
   "description": "Apache-2.0 self-hosted collaboration server for Amalgative Redline, Draft, and Sequence",
   "homepage": "https://amalgative.com/software/server/",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/amalgative/Server/releases/download/v0.2.15/amalgative-server-0.2.15-windows-x64.zip",
-      "hash": "847d6d14c89f7f13c452188dce90d18296e3bfc6212e76db1945831006fbad15",
-      "extract_dir": "amalgative-server-0.2.15-windows-x64"
+      "url": "https://github.com/amalgative/Server/releases/download/v0.2.16/amalgative-server-0.2.16-windows-x64.zip",
+      "hash": "238652ed602f9da5cc7553a40592f9dd884a7c054609a95a94fa53e71a10207b",
+      "extract_dir": "amalgative-server-0.2.16-windows-x64"
     },
     "arm64": {
-      "url": "https://github.com/amalgative/Server/releases/download/v0.2.15/amalgative-server-0.2.15-windows-arm64.zip",
-      "hash": "d3d98edca0426795b6e98f5fcf2051804e9875166cb8d6c7b35e2f40ee498b8d",
-      "extract_dir": "amalgative-server-0.2.15-windows-arm64"
+      "url": "https://github.com/amalgative/Server/releases/download/v0.2.16/amalgative-server-0.2.16-windows-arm64.zip",
+      "hash": "83f6e729618e33153dbaedfb6bc87fa9999f2224e19e01d583568dc73a5a02d5",
+      "extract_dir": "amalgative-server-0.2.16-windows-arm64"
     }
   },
   "bin": [
